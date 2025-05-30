@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-This is the Jamieson Lab!
+This is the [Jamieson Lab](https://labs.utsouthwestern.edu/jamieson-lab) based at the University of Texas Southwestern Medical Center!
 
 <!--
 
