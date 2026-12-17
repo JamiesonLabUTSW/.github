@@ -5,7 +5,7 @@ Led by **Andrew R. Jamieson, Ph.D.**
 
 [Lab Website](https://labs.utsouthwestern.edu/jamieson-lab) · [Publications](https://labs.utsouthwestern.edu/jamieson-lab/publications) · [UTSW Faculty Profile](https://profiles.utsouthwestern.edu/profile/170480/andrew-jamieson.html) · [Google Scholar](https://scholar.google.com/citations?user=4_UaAnYAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-5416-9379) · [YouTube](https://www.youtube.com/@JamiesonLabUTSW)
 
-We develop and evaluate multimodal artificial intelligence, local open-weight machine-learning systems, biomedical imaging methods, and theoretical computational models across medical education, clinical decision support, spatial biology, and NeuroAI.
+We develop and evaluate multimodal artificial intelligence, local open-weight machine-learning systems, biomedical imaging methods, and theoretical computational models across medical education, surgical and procedural training, Alzheimer’s and cognitive-aging research, spatial biology, and NeuroAI.
 
 ---
 
@@ -22,7 +22,8 @@ We develop and evaluate multimodal artificial intelligence, local open-weight ma
 ## Core Research Themes
 
 - **Multimodal AI for Clinical Skills & Medical Education:** Evidence-grounded audio, video, and documentation assessment for OSCEs and graduate medical education, emphasizing transparent rubrics, faculty oversight, and reproducible evaluation.
-- **Local Healthcare AI:** We evaluate open-weight models for on-premises inference in hospital and simulation settings.
+- **Surgical, Procedural & Cognitive-Aging Research (MAPLES / OASIS Applications):** Extending our multimodal rubric and interaction-analysis frameworks beyond medical school OSCEs into surgical and procedural skills coaching (including robotic and acute-care simulation) as well as conversational and social-interaction research in Alzheimer’s disease and cognitive aging.
+- **Local Healthcare AI:** We evaluate open-weight models for on-premises inference in hospital, simulation, and clinical research settings.
 - **Computational Biology, Imaging & NeuroAI:** Quantitative representation learning across spatial biology, high-throughput cellular imaging, and group-equivariant probabilistic neural-circuit models.
 
 ---
